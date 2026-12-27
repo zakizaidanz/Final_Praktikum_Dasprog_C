@@ -1,0 +1,114 @@
+Semen|Semen Gresik 40kg|Semen portland untuk konstruksi umum, harga per sak|58000
+Semen|Semen Tiga Roda 50kg|Semen portland komposit, harga per sak|72000
+Semen|Semen Putih 40kg|Semen putih untuk nat dan finishing, harga per sak|95000
+Semen|Semen Instan Mortar 25kg|Perekat bata ringan siap pakai, harga per sak|48000
+Semen|Semen Perekat Keramik 25kg|Perekat keramik dan granit, harga per sak|65000
+Semen|Semen Holcim 40kg|Semen portland serbaguna, harga per sak|61000
+Semen|Semen Conch 50kg|Semen portland komposit, harga per sak|74000
+Semen|Semen Merah Putih 40kg|Semen untuk pondasi dan cor, harga per sak|59000
+Semen|Semen Padang 40kg|Semen portland kuat tahan lama, harga per sak|60000
+Semen|Semen Andalas 40kg|Semen portland komposit, harga per sak|57000
+Semen|Semen Mortar Bata Ringan 40kg|Adukan siap pakai bata ringan, harga per sak|68000
+Semen|Semen Waterproofing 20kg|Semen anti bocor untuk dak dan toren, harga per sak|135000
+Semen|Semen Grout Nat Abu 5kg|Nat semen halus warna abu, harga per bungkus|38000
+Semen|Semen Acian Halus 25kg|Acian dinding siap pakai, harga per sak|52000
+Semen|Semen Rapid Hardening 40kg|Semen cepat kering untuk perbaikan, harga per sak|88000
+Semen|Semen Beton K-300 40kg|Campuran semen untuk beton mutu tinggi, harga per sak|79000
+Semen|Semen Perekat Bata Ringan 40kg|Perekat khusus bata ringan, harga per sak|72000
+Semen|Pasir Cor Karung|Pasir bangunan dalam karung, harga per karung|18000
+Semen|Pasir Halus Pasang Karung|Pasir halus untuk plester, harga per karung|20000
+Semen|Kerikil Split Karung|Batu split untuk cor, harga per karung|25000
+Semen|Besi Beton 8mm|Besi beton polos panjang 12 meter, harga per batang|68000
+Semen|Kawat Bendrat 1kg|Kawat pengikat besi beton, harga per kg|22000
+Cat|Cat Tembok Dulux Catylac 5kg|Cat tembok interior warna putih, harga per pail|185000
+Cat|Cat Tembok Avitex 25kg|Cat tembok eksterior tahan cuaca, harga per pail|720000
+Cat|Cat Kayu dan Besi Avian 1kg|Cat minyak untuk kayu dan besi, harga per kaleng|68000
+Cat|Plamir Tembok 5kg|Dempul dasar tembok sebelum pengecatan, harga per pail|85000
+Cat|Kuas Cat 3 inci|Kuas cat bulu sintetis, harga per pcs|15000
+Cat|Cat Tembok Nippon Vinilex 5kg|Cat tembok interior mudah dibersihkan, harga per pail|165000
+Cat|Cat Tembok Jotun Majestic 2.5L|Cat interior anti noda, harga per kaleng|215000
+Cat|Cat Genteng Weathershield 4kg|Cat genteng tahan panas dan hujan, harga per kaleng|195000
+Cat|Cat Dasar Alkali Resisting 5kg|Cat dasar penetral alkali tembok baru, harga per pail|130000
+Cat|Cat Besi Meni Merah 1kg|Cat anti karat dasar besi, harga per kaleng|58000
+Cat|Cat Semprot Pylox Hitam 400cc|Cat semprot serbaguna warna hitam, harga per kaleng|38000
+Cat|Cat Semprot Pylox Putih 400cc|Cat semprot serbaguna warna putih, harga per kaleng|38000
+Cat|Thinner A Special 1L|Pengencer cat minyak, harga per botol|32000
+Cat|Politur Kayu Natural 1kg|Pelapis kayu warna natural, harga per kaleng|85000
+Cat|Cat Lantai Epoxy 4kg|Cat lantai garasi dan gudang, harga per kaleng|310000
+Cat|Roller Cat 9 inci|Roller cat dengan gagang, harga per pcs|28000
+Cat|Baki Cat Plastik|Baki tempat cat untuk roller, harga per pcs|12000
+Cat|Amplas Kasar No 80|Kertas amplas untuk kayu dan besi, harga per lembar|3500
+Cat|Amplas Halus No 240|Kertas amplas halus finishing, harga per lembar|3500
+Cat|Lakban Kertas Masking 2 inci|Lakban kertas untuk batas pengecatan, harga per roll|14000
+Cat|Cat Anti Bocor Dak 5kg|Pelapis waterproof atap dan dak beton, harga per pail|275000
+Cat|Pewarna Cat Tinting Merah 100ml|Pewarna campuran cat warna merah, harga per botol|18000
+Cat|Dempul Kayu 1kg|Dempul untuk menambal kayu, harga per kaleng|45000
+Cat|Kuas Cat 1 inci|Kuas cat kecil untuk detail, harga per pcs|6000
+Keramik|Keramik Lantai 40x40 Putih|Keramik polos glossy, isi 6 pcs per dus, harga per dus|78000
+Keramik|Keramik Lantai 60x60 Granit|Granit tile motif marmer, isi 4 pcs per dus, harga per dus|245000
+Keramik|Keramik Dinding 25x40|Keramik dinding kamar mandi, isi 11 pcs per dus, harga per dus|110000
+Keramik|Keramik Teras Kasar 30x30|Keramik anti slip luar ruangan, isi 11 pcs per dus, harga per dus|92000
+Keramik|Nat Keramik 1kg|Pengisi sela keramik berbagai warna, harga per bungkus|18000
+Keramik|Keramik Lantai 50x50 Krem|Keramik lantai warna krem, isi 4 pcs per dus, harga per dus|98000
+Keramik|Keramik Lantai 30x30 Motif Batu|Keramik kamar mandi motif batu, isi 11 pcs per dus, harga per dus|75000
+Keramik|Granit 80x80 Glossy Abu|Granit polished abu tua, isi 3 pcs per dus, harga per dus|420000
+Keramik|Granit 60x120 Marmer Putih|Granit besar motif marmer, isi 2 pcs per dus, harga per dus|560000
+Keramik|Keramik Dinding 20x25 Putih|Keramik dinding dapur, isi 20 pcs per dus, harga per dus|85000
+Keramik|Keramik Dinding 30x60 Motif Kayu|Keramik dinding motif kayu, isi 6 pcs per dus, harga per dus|165000
+Keramik|Keramik Mozaik 30x30 Biru|Mozaik kolam renang, harga per lembar|35000
+Keramik|Keramik Plint 10x40 Putih|Plint lantai putih, isi 10 pcs per dus, harga per dus|48000
+Keramik|Keramik Tangga 25x100|Keramik anak tangga anti slip, harga per pcs|42000
+Keramik|Keramik Kamar Mandi 25x25 Anti Slip|Keramik lantai kamar mandi, isi 15 pcs per dus, harga per dus|82000
+Keramik|Granit Tile 60x60 Doff Hitam|Granit doff warna hitam, isi 4 pcs per dus, harga per dus|265000
+Keramik|Keramik Lantai 40x40 Motif Kayu|Keramik motif kayu, isi 6 pcs per dus, harga per dus|88000
+Keramik|Keramik Lis Dinding Emas|Lis dekorasi dinding, panjang 25 cm, harga per pcs|9000
+Keramik|Spacer Keramik 2mm|Pengatur jarak nat keramik, isi 100 pcs, harga per bungkus|12000
+Keramik|Pemotong Keramik Manual 60cm|Alat potong keramik manual, harga per unit|185000
+Keramik|Karet Pengisi Nat|Alat pengisi nat dari karet, harga per pcs|8000
+Keramik|Nat Epoxy Gold 1kg|Nat epoxy kilau emas, harga per bungkus|65000
+Keramik|Pembersih Keramik 1L|Cairan pembersih noda keramik, harga per botol|28000
+Sanitasi|Closet Duduk Toto|Kloset duduk keramik dengan flush tank, harga per unit|1450000
+Sanitasi|Kran Air Tembok 1/2 inci|Kran air bahan kuningan, harga per pcs|35000
+Sanitasi|Pipa PVC Rucika 3 inci|Pipa PVC tipe AW panjang 4 meter, harga per batang|85000
+Sanitasi|Shower Set Mandi|Shower tangan lengkap dengan selang, harga per set|165000
+Sanitasi|Floor Drain Stainless|Saringan lantai stainless 10x10 cm, harga per pcs|28000
+Sanitasi|Closet Jongkok Ina|Kloset jongkok keramik putih, harga per unit|185000
+Sanitasi|Wastafel Gantung Putih|Wastafel keramik tanpa kaki, harga per unit|320000
+Sanitasi|Kran Wastafel Stainless|Kran wastafel tuas tunggal, harga per pcs|95000
+Sanitasi|Bak Mandi Fiber 100L|Bak mandi fiberglass, harga per unit|275000
+Sanitasi|Toren Air Penguin 500L|Tandon air plastik, harga per unit|780000
+Sanitasi|Toren Air Penguin 1000L|Tandon air plastik, harga per unit|1450000
+Sanitasi|Pipa PVC Rucika 4 inci|Pipa PVC tipe AW panjang 4 meter, harga per batang|125000
+Sanitasi|Pipa PVC Rucika 1/2 inci|Pipa PVC tipe AW panjang 4 meter, harga per batang|18000
+Sanitasi|Pipa PVC Rucika 3/4 inci|Pipa PVC tipe AW panjang 4 meter, harga per batang|24000
+Sanitasi|Knee PVC 3 inci|Sambungan belokan 90 derajat, harga per pcs|9000
+Sanitasi|Tee PVC 3 inci|Sambungan T pipa, harga per pcs|12000
+Sanitasi|Lem Pipa PVC 100g|Perekat sambungan pipa PVC, harga per tube|14000
+Sanitasi|Selang Spiral Shower 1.5m|Selang pengganti shower, harga per pcs|45000
+Sanitasi|Jet Shower Bidet|Semprotan bidet stainless, harga per set|75000
+Sanitasi|Sifon Botol Wastafel|Sifon pembuangan wastafel, harga per pcs|38000
+Sanitasi|Pompa Air Shimizu 125W|Pompa air sumur dangkal, harga per unit|650000
+Sanitasi|Saringan Air Inline 10 inci|Filter air rumah tangga, harga per set|85000
+Elektronik|Lampu LED Philips 12W|Lampu LED bohlam cahaya putih, harga per pcs|42000
+Elektronik|Kabel NYM 2x1.5mm|Kabel listrik instalasi rumah, harga per meter|9500
+Elektronik|Saklar Broco Tunggal|Saklar tanam satu tombol, harga per pcs|18000
+Elektronik|Stop Kontak Panasonic|Stop kontak tanam dua lubang, harga per pcs|24000
+Elektronik|MCB Schneider 10A|Pemutus arus 1 fasa 10 ampere, harga per pcs|55000
+Elektronik|Lampu LED Philips 18W|Lampu LED bohlam cahaya putih, harga per pcs|58000
+Elektronik|Lampu LED Panel 12W Slim|Lampu panel tanam plafon, harga per pcs|65000
+Elektronik|Lampu TL LED 18W 120cm|Lampu tabung LED panjang, harga per pcs|38000
+Elektronik|Fitting Lampu E27|Dudukan lampu ulir E27, harga per pcs|6000
+Elektronik|Kabel NYM 3x2.5mm|Kabel listrik tiga inti, harga per meter|22000
+Elektronik|Kabel NYA 1.5mm|Kabel tunggal instalasi, harga per meter|4500
+Elektronik|Kabel Roll 5 Meter 4 Lubang|Terminal colokan dengan kabel 5 meter, harga per unit|75000
+Elektronik|Saklar Ganda Broco|Saklar tanam dua tombol, harga per pcs|24000
+Elektronik|Saklar Tukar Panasonic|Saklar tangga dua arah, harga per pcs|28000
+Elektronik|Stop Kontak Broco Triple|Stop kontak tiga lubang, harga per pcs|30000
+Elektronik|MCB Schneider 16A|Pemutus arus 1 fasa 16 ampere, harga per pcs|58000
+Elektronik|MCB Schneider 32A|Pemutus arus 1 fasa 32 ampere, harga per pcs|75000
+Elektronik|Box MCB 4 Group|Kotak panel MCB empat jalur, harga per unit|85000
+Elektronik|Pipa Conduit Putih 20mm|Pipa pelindung kabel panjang 4 meter, harga per batang|12000
+Elektronik|Isolasi Listrik Nitto|Pita isolasi listrik hitam, harga per roll|6500
+Elektronik|Fitting Lampu Gantung Hitam|Dudukan lampu gantung dengan kabel 1m, harga per pcs|22000
+Elektronik|Sensor Gerak Lampu|Sensor gerak otomatis untuk lampu, harga per pcs|65000
+Elektronik|Stabilizer Listrik 1000VA|Penstabil tegangan listrik, harga per unit|420000
